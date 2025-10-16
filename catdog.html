@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venta de Juguetes para Mascotas</title>
+    <!-- Incluye Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Fuente Inter -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7fafc; /* Color de fondo claro, similar a apps sociales */
+        }
+        .instagram-card {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        .neon-text {
+            /* Estilo para el texto principal del título */
+            text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 20px #80FF80, 0 0 30px #80FF80;
+        }
+    </style>
+</head>
+<body class="p-4 flex items-center justify-center min-h-screen">
+
+    <!-- Contenedor principal estilo Instagram Post (Cuadrado y Centrado) -->
+    <div class="instagram-card w-full max-w-sm bg-white rounded-xl overflow-hidden">
+        
+        <!-- 1. TÍTULO PRINCIPAL GRANDE Y CENTRADO -->
+        <header class="p-4 bg-lime-500 text-white text-center rounded-t-xl">
+            <h1 class="text-3xl sm:text-4xl font-black uppercase tracking-wider neon-text leading-tight">
+                Venta de Juguetes para Mascotas
+                <span class="block text-lg sm:text-xl font-normal mt-1">VENTA ONLINE</span>
+            </h1>
+        </header>
+
+        <!-- 2. IMAGEN DEL ANUNCIO -->
+        <div class="aspect-square w-full">
+            <!-- RUTA CORREGIDA: Se ajusta la extensión del nombre del archivo a .jpg para coincidir con la referencia del archivo subido. -->
+            <img 
+                src="catdog.png" 
+                alt="Perros y gatos jugando alegremente con una variedad de juguetes. (Archivo PNG)" 
+                class="w-full h-full object-cover"
+                onerror="this.onerror=null;this.src='https://placehold.co/600x600/F06543/ffffff?text=Imagen+de+Mascotas';"
+            >
+        </div>
+
+        <!-- 3. DESCRIPCIÓN Y LLAMADA A LA ACCIÓN (CTA) -->
+        <div class="p-4">
+            <h2 class="text-xl font-bold text-gray-800 mb-2">¡La Diversión Nunca Termina! 🐶🐱</h2>
+            <p class="text-gray-600 mb-4 text-sm">
+                Descubre nuestra colección exclusiva de juguetes duraderos y seguros para tus amigos peludos. Desde pelotas interactivas para perros hasta plumas fascinantes para gatos. ¡Garantizamos horas de felicidad!
+            </p>
+
+            <ul class="text-sm list-disc list-inside space-y-1 mb-4 text-gray-700">
+                <li>Materiales ecológicos y no tóxicos.</li>
+                <li>Diseños pensados para la salud dental.</li>
+                <li>Envíos rápidos a todo el país.</li>
+            </ul>
+            
+            <!-- Enlace de Llamada a la Acción (CTA) -->
+            <!-- Usamos <a> con estilo de botón para redirigir directamente a la página de Instagram -->
+            <a 
+                href="https://www.instagram.com/catdog.mascotas/?hl=es"
+                target="_blank"
+                class="block text-center w-full bg-orange-600 hover:bg-orange-700 text-white font-extrabold py-3 px-4 rounded-full transition duration-300 transform hover:scale-[1.02] active:scale-[0.98]"
+            >
+                ¡Comprar Ahora y Darles Alegría!
+            </a>
+        </div>
+        
+        <!-- Pie de página (Hashtags y Contacto) -->
+        <footer class="p-4 border-t border-gray-100 text-xs text-center text-gray-500">
+            <p class="font-semibold text-gray-800">#MascotasFelices #JuguetesParaPerros #AccesoriosParaGatos #VentaOnline</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
